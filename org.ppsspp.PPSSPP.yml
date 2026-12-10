@@ -69,8 +69,8 @@ modules:
     sources:
       - type: git
         url: &ppsspp-url https://github.com/hrydgard/ppsspp.git
-        tag: v1.20.4
-        commit: fa50bb1976065c4f8b1b47af227d367fe9771555
+        tag: v2.0
+        commit: 30ac244e064748164c2ea4a135a597761aa1ab63
         x-checker-data:
           type: json
           url: https://api.github.com/repos/hrydgard/ppsspp/releases/latest
