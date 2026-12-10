@@ -57,6 +57,8 @@ modules:
           version-query: .tag_name | sub("^v"; "")
           tag-query: .tag_name
           timestamp-query: .published_at
+          release-url-template: https://github.com/hrydgard/ppsspp/releases/tag/v$version
+          is-main-source: true
 
       - type: file
         path: org.ppsspp.PPSSPP.metainfo.xml
