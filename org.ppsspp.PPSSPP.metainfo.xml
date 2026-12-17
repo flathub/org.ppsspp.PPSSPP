@@ -42,11 +42,15 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.0.1" date="2026-12-16">
+      <url type="details">https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1</url>
+      <description></description>
+    </release>
     <release version="2.0" date="2026-12-09">
       <description/>
     </release>
     <release version="1.20.4" date="2026-05-16">
-      <description></description>
+      <description/>
     </release>
     <release version="1.20.3" date="2026-03-15">
       <description/>
